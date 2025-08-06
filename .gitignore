@@ -1,0 +1,18 @@
+# Archivos y directorios de entornos virtuales
+env/
+venv/
+.venv/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*~
+
+# Archivos de datos que no se deben subir
+data/*.csv
+data/*.xlsx
+
+# Configuración del editor o IDE
+.vscode/
+.idea/
